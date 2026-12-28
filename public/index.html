@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="de" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nur Move Transport – Umzüge &amp; Transporte von A nach B</title>
+    <meta name="description" content="Nur Move Transport – Umzüge, Möbeltransporte und Kurierfahrten von A nach B. Direkt erreichbar per WhatsApp und E-Mail.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#0A0E17',
+                            dark: '#121824',
+                            card: '#1A2234',
+                            border: '#26334D',
+                            orange: '#FF6B00',
+                            orangeHover: '#E05E00',
+                            orangeLight: 'rgba(255, 107, 0, 0.15)',
+                            wa: '#1FA855',
+                            waHover: '#198E47',
+                            textGray: '#94A3B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0E17;
+            color: #F8FAFC;
+        }
+    </style>
+</head>
+<body class="bg-brand-black text-slate-100 antialiased min-h-screen flex flex-col selection:bg-brand-orange selection:text-white">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-brand-black/95 backdrop-blur-md border-b border-brand-border/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-18 py-3">
+                <a href="#home" class="flex items-center">
+                    <svg class="h-9 w-auto" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nur Move Transport">
+                        <g>
+                            <path d="M20 96 L32 24 L50 24 L38 96 Z" fill="#FFFFFF"/>
+                            <path d="M70 96 L82 24 L100 24 L88 96 Z" fill="#FFFFFF"/>
+                            <path d="M32 24 L50 24 L88 96 L70 96 Z" fill="#FF6B00"/>
+                            <circle cx="108" cy="12" r="11" fill="#FF6B00" fill-opacity="0.25"/>
+                            <circle cx="108" cy="12" r="5.5" fill="#FF6B00"/>
+                            <path d="M2 58 H14 M6 74 H18" stroke="#FF6B00" stroke-width="4" stroke-linecap="round" stroke-opacity="0.65"/>
+                        </g>
+                        <text x="138" y="70" font-family="'Inter', sans-serif" font-weight="800" font-size="44" letter-spacing="2" fill="#FFFFFF">NUR MOVE</text>
+                        <text x="140" y="97" font-family="'Inter', sans-serif" font-weight="600" font-size="16" letter-spacing="10.5" fill="#FF6B00">TRANSPORT</text>
+                    </svg>
+                </a>
+
+                <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#leistungen" class="hover:text-brand-orange transition-colors">Leistungen</a>
+                    <a href="#ablauf" class="hover:text-brand-orange transition-colors">Ablauf</a>
+                    <a href="#kontakt" class="hover:text-brand-orange transition-colors">Kontakt</a>
+                </nav>
+
+                <div class="flex items-center gap-2.5">
+                    <a data-wa-link href="#" target="_blank" rel="noopener" class="text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-xl bg-brand-wa hover:bg-brand-waHover text-white transition-all flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i><span>WhatsApp</span>
+                    </a>
+                    <a href="#anfrage" class="hidden sm:inline-flex text-sm font-semibold px-4 py-2 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white transition-all">
+                        Anfragen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+
+        <!-- HERO + SINGLE UNIFIED REQUEST FORM -->
+        <section id="home" class="py-10 md:py-16">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- Left: Simple Message + Photo -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-orangeLight border border-brand-orange/30 text-brand-orange text-xs font-bold uppercase tracking-wider">
+                            Umzüge &bull; Transporte &bull; Kurierdienst
+                        </span>
+
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                            Ihre Sachen sicher von <span class="text-brand-orange">A nach B</span>.
+                        </h1>
+
+                        <p class="text-base text-brand-textGray leading-relaxed">
+                            Ob Wohnungsumzug, einzelne Möbelstücke oder direkte Kurierfahrt: Wir holen pünktlich ab und liefern zuverlässig ans Ziel – einfach und ohne Umwege.
+                        </p>
+
+                        <div class="rounded-2xl overflow-hidden border border-brand-border">
+                            <img src="images/service-loading.jpg" alt="Nur Move Transport Team beim Beladen" class="w-full h-56 sm:h-64 object-cover">
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 text-center pt-1">
+                            <div class="bg-brand-dark border border-brand-border rounded-xl p-3">
+                                <p class="text-xs sm:text-sm font-bold text-white">Festpreis</p>
+                                <p class="text-[11px] text-brand-textGray">Klar vorab</p>
+                            </div>
+                            <div class="bg-brand-dark border border-brand-border rounded-xl p-3">
+                                <p class="text-xs sm:text-sm font-bold text-white">Direktfahrt</p>
+                                <p class="text-[11px] text-brand-textGray">Von Tür zu Tür</p>
+                            </div>
+                            <div class="bg-brand-dark border border-brand-border rounded-xl p-3">
+                                <p class="text-xs sm:text-sm font-bold text-white">Tragehilfe</p>
+                                <p class="text-[11px] text-brand-textGray">Auf Wunsch</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Single Simple Request Form (WhatsApp + Email) -->
+                    <div id="anfrage" class="lg:col-span-6">
+                        <div class="bg-brand-card border border-brand-border rounded-2xl p-6 shadow-2xl">
+                            <h2 class="text-xl font-bold text-white">Unverbindlich anfragen</h2>
+                            <p class="text-xs text-brand-textGray mt-1 mb-5">Einfach ausfüllen und direkt per WhatsApp oder E-Mail absenden.</p>
+
+                            <form id="request-form" class="space-y-3.5">
+                                <input type="text" id="req-website" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-brand-textGray uppercase mb-1.5">Was brauchen Sie?</label>
+                                    <div class="grid grid-cols-3 gap-2">
+                                        <label class="cursor-pointer">
+                                            <input type="radio" name="service_type" value="Umzug" checked class="peer sr-only">
+                                            <div class="py-2.5 px-2 text-center rounded-xl border border-brand-border bg-brand-black peer-checked:border-brand-orange peer-checked:bg-brand-orangeLight peer-checked:text-white text-brand-textGray text-xs font-bold transition-all">
+                                                Umzug
+                                            </div>
+                                        </label>
+                                        <label class="cursor-pointer">
+                                            <input type="radio" name="service_type" value="Möbel / Sachen" class="peer sr-only">
+                                            <div class="py-2.5 px-2 text-center rounded-xl border border-brand-border bg-brand-black peer-checked:border-brand-orange peer-checked:bg-brand-orangeLight peer-checked:text-white text-brand-textGray text-xs font-bold transition-all">
+                                                Möbel / Güter
+                                            </div>
+                                        </label>
+                                        <label class="cursor-pointer">
+                                            <input type="radio" name="service_type" value="Kurierfahrt" class="peer sr-only">
+                                            <div class="py-2.5 px-2 text-center rounded-xl border border-brand-border bg-brand-black peer-checked:border-brand-orange peer-checked:bg-brand-orangeLight peer-checked:text-white text-brand-textGray text-xs font-bold transition-all">
+                                                Kurierfahrt
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    <div>
+                                        <label for="req-origin" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Von (Abholort) *</label>
+                                        <input type="text" id="req-origin" required placeholder="PLZ oder Stadt"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                    <div>
+                                        <label for="req-destination" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Nach (Zielort) *</label>
+                                        <input type="text" id="req-destination" required placeholder="PLZ oder Stadt"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    <div>
+                                        <label for="req-name" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Ihr Name *</label>
+                                        <input type="text" id="req-name" required placeholder="Vor- und Nachname"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                    <div>
+                                        <label for="req-phone" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Telefon / WhatsApp</label>
+                                        <input type="tel" id="req-phone" placeholder="+49 170 1234567"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    <div>
+                                        <label for="req-email" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">E-Mail (für E-Mail-Antwort)</label>
+                                        <input type="email" id="req-email" placeholder="ihre@email.de"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                    <div>
+                                        <label for="req-date" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Wunschtermin</label>
+                                        <input type="date" id="req-date"
+                                               class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="req-details" class="block text-xs font-semibold text-brand-textGray uppercase mb-1">Was wird transportiert? (kurz beschreiben)</label>
+                                    <textarea id="req-details" rows="2" placeholder="z. B. 2-Zimmer-Umzug, Sofa + Waschmaschine, 10 Kartons..."
+                                              class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white text-sm focus:outline-none focus:border-brand-orange"></textarea>
+                                </div>
+
+                                <label class="flex items-center gap-2.5 cursor-pointer text-xs text-slate-200">
+                                    <input type="checkbox" id="req-helpers" class="w-4 h-4 accent-brand-orange rounded">
+                                    <span>Tragehilfe gewünscht (wir helfen beim Tragen)</span>
+                                </label>
+
+                                <div id="req-feedback" class="hidden p-3.5 rounded-xl text-xs"></div>
+
+                                <div class="grid sm:grid-cols-2 gap-3 pt-1">
+                                    <button type="button" id="send-wa-btn" class="w-full py-3 px-4 rounded-xl bg-brand-wa hover:bg-brand-waHover text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                        <i class="fa-brands fa-whatsapp text-lg"></i><span>Per WhatsApp senden</span>
+                                    </button>
+                                    <button type="submit" id="send-email-btn" class="w-full py-3 px-4 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                        <i class="fa-solid fa-envelope"></i><span>Per E-Mail senden</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="leistungen" class="py-14 bg-brand-dark border-t border-brand-border/60">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-10">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Unsere Leistungen</h2>
+                    <p class="text-sm text-brand-textGray mt-2">Einfacher Transport mit Transporter / Sprinter – genau auf Ihren Bedarf abgestimmt.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden">
+                        <img src="images/service-moving.jpg" alt="Umzüge" class="w-full h-44 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-white mb-1.5">Umzüge</h3>
+                            <p class="text-sm text-brand-textGray">Wohnungs-, Klein- und Büroumzüge inklusive Decken, Gurten und auf Wunsch mit Tragehilfe.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden">
+                        <img src="images/service-packing.jpg" alt="Möbel- und Kleintransporte" class="w-full h-44 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-white mb-1.5">Möbel &amp; Einzelstücke</h3>
+                            <p class="text-sm text-brand-textGray">Sofa, Schrank, Waschmaschine oder Kartons sicher von Tür zu Tür – auch für kleine Transporte.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden">
+                        <img src="images/hero-sprinter.jpg" alt="Kurierfahrten" class="w-full h-44 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-white mb-1.5">Kurier- &amp; Direktfahrten</h3>
+                            <p class="text-sm text-brand-textGray">Schnelle Direktfahrt ohne Umladen von A nach B – flexibel nach Ihrem Wunschtermin.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS + CONTACT -->
+        <section id="ablauf" class="py-14 bg-brand-black border-t border-brand-border/60">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-12">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-brand-card border border-brand-border rounded-2xl p-5">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-brand-orange text-white font-bold text-sm mb-3">1</span>
+                        <h3 class="font-bold text-white mb-1">Kurz anfragen</h3>
+                        <p class="text-xs sm:text-sm text-brand-textGray">Schreiben Sie uns über das Formular, per WhatsApp oder rufen Sie kurz an.</p>
+                    </div>
+                    <div class="bg-brand-card border border-brand-border rounded-2xl p-5">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-brand-orange text-white font-bold text-sm mb-3">2</span>
+                        <h3 class="font-bold text-white mb-1">Preis &amp; Termin</h3>
+                        <p class="text-xs sm:text-sm text-brand-textGray">Sie bekommen schnell einen klaren Festpreis und einen festen Abholtermin.</p>
+                    </div>
+                    <div class="bg-brand-card border border-brand-border rounded-2xl p-5">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-brand-orange text-white font-bold text-sm mb-3">3</span>
+                        <h3 class="font-bold text-white mb-1">Sicher geliefert</h3>
+                        <p class="text-xs sm:text-sm text-brand-textGray">Wir holen pünktlich ab und bringen Ihre Sachen direkt und sicher ans Ziel.</p>
+                    </div>
+                </div>
+
+                <!-- CONTACT BAR -->
+                <div id="kontakt" class="bg-brand-dark border border-brand-border rounded-2xl p-6 sm:p-8">
+                    <div class="text-center mb-6">
+                        <h2 class="text-2xl font-extrabold text-white">Direkter Kontakt</h2>
+                        <p class="text-sm text-brand-textGray mt-1">Wählen Sie einfach den Weg, der für Sie am bequemsten ist.</p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <a data-wa-link href="#" target="_blank" rel="noopener" class="flex items-center gap-3.5 p-4 rounded-xl bg-brand-wa/15 border border-brand-wa/40 hover:bg-brand-wa/25 transition-all">
+                            <i class="fa-brands fa-whatsapp text-2xl text-brand-wa"></i>
+                            <div>
+                                <span class="text-xs text-emerald-300 block">WhatsApp</span>
+                                <span class="text-sm font-bold text-white">Direkt schreiben</span>
+                            </div>
+                        </a>
+
+                        <a data-phone-link href="tel:+4917664808339" class="flex items-center gap-3.5 p-4 rounded-xl bg-brand-card border border-brand-border hover:border-brand-orange/50 transition-all">
+                            <i class="fa-solid fa-phone text-xl text-brand-orange"></i>
+                            <div>
+                                <span class="text-xs text-brand-textGray block">Telefon</span>
+                                <span class="text-sm font-bold text-white" data-company-phone>+49 176 64808339</span>
+                            </div>
+                        </a>
+
+                        <a data-email-link href="mailto:vepamoshakov@gmail.com" class="flex items-center gap-3.5 p-4 rounded-xl bg-brand-card border border-brand-border hover:border-brand-orange/50 transition-all">
+                            <i class="fa-solid fa-envelope text-xl text-brand-orange"></i>
+                            <div class="min-w-0">
+                                <span class="text-xs text-brand-textGray block">E-Mail</span>
+                                <span class="text-sm font-bold text-white truncate block" data-company-email>vepamoshakov@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-black border-t border-brand-border text-brand-textGray text-xs">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 <span data-company-name>Nur Move Transport</span> &bull; <span data-company-address>Albert Schweitzer Str. 17, 35080 Bad Endbach</span></p>
+            <div class="flex items-center gap-5">
+                <button type="button" data-legal-tab="impressum" class="hover:text-white">Impressum</button>
+                <button type="button" data-legal-tab="datenschutz" class="hover:text-white">Datenschutz</button>
+                <button type="button" data-legal-tab="agb" class="hover:text-white">AGB</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a data-wa-link href="#" target="_blank" rel="noopener"
+       class="fixed right-5 bottom-5 z-50 flex items-center gap-2 px-4 py-3.5 rounded-full bg-brand-wa hover:bg-brand-waHover text-white font-bold text-sm shadow-2xl transition-transform hover:scale-105"
+       aria-label="Per WhatsApp schreiben">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline">WhatsApp</span>
+    </a>
+
+    <!-- LEGAL MODAL -->
+    <div id="legalModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-brand-card border border-brand-border rounded-2xl p-6 max-w-xl w-full max-h-[82vh] overflow-y-auto relative">
+            <button type="button" id="legal-modal-close" class="absolute top-4 right-4 text-slate-400 hover:text-white" aria-label="Schließen">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <div class="flex gap-2 mb-5 border-b border-brand-border pb-3">
+                <button type="button" data-legal-switch="impressum" class="legal-switch-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-orange text-white">Impressum</button>
+                <button type="button" data-legal-switch="datenschutz" class="legal-switch-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-black text-slate-300">Datenschutz</button>
+                <button type="button" data-legal-switch="agb" class="legal-switch-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-black text-slate-300">AGB</button>
+            </div>
+
+            <div id="legal-impressum" class="legal-panel text-xs text-slate-300 space-y-3 leading-relaxed">
+                <h3 class="text-lg font-bold text-white">Impressum</h3>
+                <p><strong>Angaben gemäß &sect; 5 DDG:</strong><br>
+                <strong data-company-name>Nur Move Transport</strong><br>
+                Inhaber: Vepa Moshakov<br>
+                <span data-company-address>Albert Schweitzer Str. 17, 35080 Bad Endbach</span></p>
+                <p><strong>Kontakt:</strong><br>
+                Telefon: <span data-company-phone>+49 176 64808339</span><br>
+                E-Mail: <span data-company-email>vepamoshakov@gmail.com</span></p>
+            </div>
+
+            <div id="legal-datenschutz" class="legal-panel hidden text-xs text-slate-300 space-y-3 leading-relaxed">
+                <h3 class="text-lg font-bold text-white">Datenschutz</h3>
+                <p>Verantwortlich im Sinne der DSGVO ist <strong data-company-name>Nur Move Transport</strong>, Inhaber: Vepa Moshakov (<span data-company-address>Albert Schweitzer Str. 17, 35080 Bad Endbach</span>).</p>
+                <p>Wir verwenden Ihre Angaben aus dem Anfrageformular ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO).</p>
+                <p>Bei Kontaktaufnahme über WhatsApp gelten zusätzlich die Datenschutzhinweise von WhatsApp Ireland Limited.</p>
+            </div>
+
+            <div id="legal-agb" class="legal-panel hidden text-xs text-slate-300 space-y-3 leading-relaxed">
+                <h3 class="text-lg font-bold text-white">AGB</h3>
+                <p>Alle Transporte und Umzüge erfolgen nach vorheriger Termin- und Preisvereinbarung.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
